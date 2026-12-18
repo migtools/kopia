@@ -137,6 +137,9 @@ linters:
           - perfsprint
           - revive
           - wrapcheck
+      - text: "avoid package names that conflict with Go standard library package names"
+        linters:
+          - revive
       - text: "Magic number: 1e"
         linters:
           - mnd
