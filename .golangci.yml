@@ -83,6 +83,10 @@ linters:
     modernize:
       disable:
         - omitzero
+        # go 1.26 target activates these go1.26-only rewrites on existing
+        # upstream code; disabled to avoid rewriting upstream-owned sources
+        - newexpr
+        - stditerators
     wsl_v5:
       allow-whole-block: true
 
